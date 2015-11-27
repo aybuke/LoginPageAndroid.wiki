@@ -1,1 +1,1 @@
-Yazılım Mühendisliği Bloglarım burada olacak. 
+Yazılım Mühendisliği Dersi Blog yazılarım burada. 
