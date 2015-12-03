@@ -34,18 +34,17 @@ değer vermeye kanaat getirdik.)
 
 
 Avantajları:
-
-    Ekip ruhu kazandırır.
-    Planlama ve yürütme bir arada olduğu için sürdürülebilir kalite sağlar.
-    Ayrıntılı plan süreçleri yerine iteratif planlar (tekrar eden süreçler) uygulanır.
-    Müşteri ihtiyaçlarına uygunluk önemlidir, sık sık ürün çıktısı verilir ve müşteriden gelen geri bildirimlerle ihtiyaca uygun, doğru ürün çıkarılır.
+  - Ekip ruhu kazandırır.
+  - Planlama ve yürütme bir arada olduğu için sürdürülebilir kalite sağlar.
+  - Ayrıntılı plan süreçleri yerine iteratif planlar (tekrar eden süreçler) uygulanır.
+  - Müşteri ihtiyaçlarına uygunluk önemlidir, sık sık ürün çıktısı verilir ve müşteriden gelen geri bildirimlerle ihtiyaca uygun, doğru ürün çıkarılır.
 
 Dezavantajları:
 
-    Kurumsal bir yapıda uygulamak için ciddi anlamda zorlanırsınız.
-    Hedefler kısa vadeli olduğu için ekip üzerinde sonuç baskısı oluşabilir.
-    Kısa süreli ürün teslimi sonucunda gelen geri bildirimlerle çalışma sürelerinin artması muhtemeldir.
-    Dokümantasyon konusundaki bilinen birçok şeyin, tabiri caizse, “gereksiz” kılınması durumu vardır.
+  - Kurumsal bir yapıda uygulamak için ciddi anlamda zorlanırsınız.
+  - Hedefler kısa vadeli olduğu için ekip üzerinde sonuç baskısı oluşabilir.
+  - Kısa süreli ürün teslimi sonucunda gelen geri bildirimlerle çalışma sürelerinin artması muhtemeldir.
+  - Dokümantasyon konusundaki bilinen birçok şeyin, tabiri caizse, “gereksiz” kılınması durumu vardır.
  
 ** 5. Kanban Board Nedir? **
 
